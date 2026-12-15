@@ -1,0 +1,7 @@
+{
+  "name": "safalta-paper-maker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI Question Paper Maker for Safalta Express Coaching Centre (Bihar Board A4 Format)"
+}
